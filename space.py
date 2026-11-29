@@ -38,3 +38,4 @@ def draw_color_portal():
 draw_color_portal()
 
 print("Портал открыт. Добро пожаловать в неизведанное... 🌌")
+print()
